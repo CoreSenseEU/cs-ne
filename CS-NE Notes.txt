@@ -1,0 +1,11 @@
+CS-NE Notes
+==========================================================
+
+
+Reasoning-Based Robotic Navigation with NVIDIA Alpamayo
+
+https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/?mkt_tok=MTU2LU9GTi03NDIAAAGl7oA_V4s7DTZbQxl73rwD00J1z0A5ASnqXRjDXwj76FRDsfUtZ9GvYR_QbvP7j2PlcWgKG02w56Y1MNaMToAKQGLzYoMDIuPKRg1UF7O-qDPAEjJp8Uun
+
+https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics?mkt_tok=MTU2LU9GTi03NDIAAAGl7oA_V0hNJ6pbqUDFrgGjWjTWIADVThSR47d0_OkZcx19WnvkeYQlx5QRBT-Ja2vhjDAwQCFUQY6kqzknlBg44wtTqdIdK2jE3VotxFRYeFAB8TscIAJZ
+
+
